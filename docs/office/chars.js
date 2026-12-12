@@ -41,7 +41,7 @@ const TEAM={
  weekly:{rank:"과장",a:"owl",shirt:"#38bdf8",acc:["glasses","report"],animal:"부엉이",say:["주간 보고 올립니다","숫자는 거짓말 안 해요","일요일 저녁이 제 시간"]},
  poster:{rank:"대리",a:"cat",shirt:"#60a5fa",acc:["watch"],animal:"고양이",say:["정시 게시 완료!","1분도 안 늦어요","다음 글 대기 중!"]},
  check:{rank:"대리",a:"dog",shirt:"#f87171",acc:["hat","magnifier"],animal:"강아지",say:["범인은 채널 아이디!","수상한 냄새가…","오늘 숫자 이상 무!"]},
- reply:{rank:"사원",a:"rabbit",shirt:"#a78bfa",acc:["bell"],animal:"토끼",say:["댓글 왔나요?!","알림 소리 들렸어요!","답장 바로 할게요"]},
+ reply:{rank:"사원",a:"rabbit",shirt:"#a78bfa",acc:["bell"],animal:"토끼",say:["댓글 왔다!!","사장님 댓글 3개요!","답장은 제가 할게요."]},
  stats:{rank:"사원",a:"hamster",shirt:"#34d399",acc:["calc"],animal:"햄스터",say:["팔로워 +1 기록 완료","볼에 숫자 저장 중","조회수 세는 중~"]},
  gold:{rank:"MZ 사원",a:"squirrel",shirt:"#facc15",tie:"none",acc:["earphone"],animal:"다람쥐",say:["특가 떴다 ㄱㄱ","아침이 제일 바빠요","퇴근은 칼퇴요 ㅎ"]},
  key:{rank:"고문",a:"turtle",shirt:"#94a3b8",tie:"wide",acc:["key","glasses"],animal:"거북이",say:["보름에 한 번 출근합니다","열쇠는 내가 지키지","천천히, 하지만 확실히"]},
